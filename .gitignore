@@ -1,0 +1,25 @@
+# Environment
+.env
+venv/
+my_env/
+__pycache__/
+*.pyc
+.DS_Store
+/.pytest_cache/
+.pytest_cache/
+
+# Playwright
+playwright/.local-browsers/
+
+# Node
+frontend/node_modules/
+node_modules/
+
+# Python virtual environments
+*.egg-info/
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/

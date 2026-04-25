@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <!-- Background circle -->
+  <circle cx="32" cy="32" r="30" fill="#0a0a0a" stroke="#1f2937" stroke-width="1.5"/>
+  
+  <!-- Browser window -->
+  <rect x="14" y="18" width="36" height="26" rx="3" fill="#111827" stroke="#3b82f6" stroke-width="1.5"/>
+  
+  <!-- Browser top bar -->
+  <rect x="14" y="18" width="36" height="7" rx="3" fill="#1f2937"/>
+  <rect x="14" y="22" width="36" height="3" fill="#1f2937"/>
+  
+  <!-- Browser dots -->
+  <circle cx="20" cy="21.5" r="1.5" fill="#ef4444"/>
+  <circle cx="25" cy="21.5" r="1.5" fill="#f59e0b"/>
+  <circle cx="30" cy="21.5" r="1.5" fill="#10b981"/>
+  
+  <!-- URL bar -->
+  <rect x="34" y="19.5" width="13" height="4" rx="2" fill="#0a0a0a" stroke="#374151" stroke-width="0.5"/>
+
+  <!-- Agent cursor / crosshair inside browser -->
+  <circle cx="32" cy="33" r="5" stroke="#3b82f6" stroke-width="1.5" stroke-dasharray="2 1.5"/>
+  <circle cx="32" cy="33" r="1.5" fill="#3b82f6"/>
+  <line x1="32" y1="27" x2="32" y2="29" stroke="#3b82f6" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="32" y1="37" x2="32" y2="39" stroke="#3b82f6" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="26" y1="33" x2="28" y2="33" stroke="#3b82f6" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="36" y1="33" x2="38" y2="33" stroke="#3b82f6" stroke-width="1.5" stroke-linecap="round"/>
+
+  <!-- Voice wave left -->
+  <path d="M10 30 Q8 33 10 36" stroke="#10b981" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+  <path d="M7 28 Q4 33 7 38" stroke="#10b981" stroke-width="1" stroke-linecap="round" fill="none" opacity="0.5"/>
+
+  <!-- Voice wave right -->
+  <path d="M54 30 Q56 33 54 36" stroke="#10b981" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+  <path d="M57 28 Q60 33 57 38" stroke="#10b981" stroke-width="1" stroke-linecap="round" fill="none" opacity="0.5"/>
+
+  <!-- Glow effect -->
+  <circle cx="32" cy="33" r="5" stroke="#3b82f6" stroke-width="3" opacity="0.1"/>
+</svg>

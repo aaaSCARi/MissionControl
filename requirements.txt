@@ -1,0 +1,10 @@
+browser-use
+playwright
+openai
+twilio
+flask
+python-dotenv
+langchain_openai
+pytest
+fastapi
+uvicorn
